@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile | Creativa</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">Creativa</a>
+            <nav>
+                <a href="index.html#profiles" class="nav-link">Back to Demos</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="profile-page">
+        <div class="container">
+            <section class="profile-header">
+                <div class="profile-image-container">
+                    <img id="profile-img" src="https://via.placeholder.com/150" alt="Profile picture">
+                </div>
+                <div class="profile-info">
+                    <h1 id="profile-name">User Name</h1>
+                    <p class="role" id="profile-role">Creative Role</p>
+                    <p class="location" id="profile-location"><i data-feather="map-pin"></i> Location</p>
+                </div>
+            </section>
+
+            <section class="profile-details">
+                <div class="bio-container">
+                    <h2>About Me</h2>
+                    <p id="profile-bio">A short bio will be displayed here.</p>
+                </div>
+                <div class="contact-container">
+                    <h2>Get in Touch</h2>
+                    <div class="social-links" id="profile-socials">
+                        </div>
+                    <a href="#" id="contact-me-btn" class="cta-button">Contact Me</a>
+                </div>
+            </section>
+
+            <section class="gallery-section">
+                <h2>My Work</h2>
+                <div class="gallery-grid" id="profile-gallery">
+                    </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Creativa. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        feather.replace();
+    </script>
+</body>
+</html>
